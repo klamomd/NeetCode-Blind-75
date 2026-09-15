@@ -23,4 +23,3 @@ Still to complete:
 16 - Intervals
 	63 - Insert Interval
 	64 - Merge Intervals
-	67 - Meeting Rooms II
