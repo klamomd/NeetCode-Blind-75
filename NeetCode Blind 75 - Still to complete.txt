@@ -1,25 +1,11 @@
 Still to complete:
 ==
 
-03 - Sliding Window
-	14 - Longest Repeating Character Replacement
-	15 - Minimum Window Substring
-
 10 - Tries
-	40 - Design Add And Search Words Data Structure
 	41 - Word Search II
 
 11 - Graphs
 	44 - Pacific Atlantic Water Flow
-	46 - Graph Valid Tree
-	47 - Number of Connected Components In An Undirected Graph
 
 12 - Advanced Graphs
 	48 Alien Dictionary
-
-14 - 2-D Dynamic Programming
-	59 - Unique Paths
-
-16 - Intervals
-	63 - Insert Interval
-	64 - Merge Intervals
