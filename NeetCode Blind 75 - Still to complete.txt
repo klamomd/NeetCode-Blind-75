@@ -1,5 +1,1 @@
-Still to complete:
-==
-
-10 - Tries
-	41 - Word Search II
+ALL DONE :D
